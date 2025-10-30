@@ -2,7 +2,7 @@
     $a = 10;
     $b = 5;
 
-    $c = $a + $b;
+    $c = -$a + +$b;
     echo "10 + 5 = $c \n";
 
     $d = $a - $b;
@@ -13,6 +13,9 @@
 
     $f = $a / $b;
     echo "10 / 5 = $f \n";
+
+    echo 10 % 4; echo "\n";
+    echo 2 ** 3; echo "\n";
 
     /*
     Operator        Name	            Example     Result
